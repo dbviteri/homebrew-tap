@@ -22,12 +22,6 @@ StreamBridge also updates itself, so the version in Applications may be newer th
 brew uninstall --cask dbviteri/tap/streambridge
 ```
 
-To also remove the app's settings and cached data:
-
-```sh
-brew uninstall --zap --cask dbviteri/tap/streambridge
-```
-
 ## Links
 
 - Website: https://streambridgeforplex.com/
