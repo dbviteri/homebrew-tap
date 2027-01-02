@@ -1,6 +1,6 @@
 cask "streambridge" do
-  version "3.8.1"
-  sha256 "03ec88f1580e8745c6f796cd38edddd15c48dfe0a6ec878b07411840eb916aea"
+  version "3.8.2"
+  sha256 "02af82481a2f08e5d71c429dfc9ef9c61184e81a01de73fb428136b0cfa9014a"
 
   url "https://streambridgeforplex.com/download/StreamBridge-#{version}.zip"
   name "StreamBridge for Plex"
